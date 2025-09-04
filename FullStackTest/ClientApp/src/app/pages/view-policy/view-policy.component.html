@@ -1,0 +1,57 @@
+<div class="main-cont">
+  <div class="cont-title">
+    <div class="d-inline-block mr-65pct">View Policy</div>
+    <div class="d-inline-block">
+      <button
+        mat-raised-button
+        aria-label="add policy"
+        (click)="createPolicy(newPolicy)"
+      >
+        Add Policy
+      </button>
+      <button
+        mat-raised-button
+        aria-label="delete"
+        (click)="deletePolicy(383002)"
+      >
+        Delete
+      </button>
+      <button
+        mat-raised-button
+        aria-label="update"
+        (click)="editPolicy(355679, holderUpdate)"
+      >
+        Update
+      </button>
+    </div>
+  </div>
+  <div class="p-20px">
+    <div>
+      <div class="row">
+        <div class="column-header mw-35px">ch</div>
+        <div class="column-header">Policy No</div>
+        <div class="column-header">Name</div>
+        <div class="column-header">Age</div>
+        <div class="column-header">Gender</div>
+        <div class="column-header">Actions</div>
+      </div>
+      <div class="row">
+        <div class="column mw-35px">ch</div>
+        <div class="column">739562</div>
+        <div class="column">Dwayne Johnson</div>
+        <div class="column">44</div>
+        <div class="column">Male</div>
+        <div class="column">
+          <div class="icon-wrap">
+            <mat-icon aria-label="icon" class="cursor icon-clr"
+              >edit_document</mat-icon
+            >
+            <mat-icon aria-label="icon" class="cursor icon-clr"
+              >delete</mat-icon
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

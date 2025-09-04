@@ -1,0 +1,93 @@
+/* You can add global styles to this file, and also import other style files */
+
+$icon-clr: #34495e;
+$data-header-br-cr: #d6dade;
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+}
+
+.mt-10vw {
+  margin-top: 10vw;
+}
+
+.mr-10px {
+  margin-right: 10px;
+}
+
+.m-5pct {
+  margin: 5%;
+}
+
+.mr-65pct {
+  margin-right: 65%;
+}
+
+.p-t-2px {
+  padding-top: 2px;
+}
+
+.p-20px {
+  padding: 20px 20px 20px 20px;
+}
+
+.w-85pct {
+  width: 85%;
+}
+
+.mw-35px {
+  max-width: 35px;
+}
+
+.va-sub {
+  vertical-align: sub;
+}
+
+.cont-title {
+  padding: 20px 20px 0 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+  padding: 5px;
+}
+
+.column-header {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+  font-weight: bold;
+  border-bottom: 2px solid $data-header-br-cr;
+  padding: 5px 5px 10px 5px;
+}
+
+.icon-wrap {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.icon-clr {
+  color: $icon-clr;
+}

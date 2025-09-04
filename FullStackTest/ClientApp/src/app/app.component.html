@@ -1,0 +1,66 @@
+<div class="app-cont">
+  <div class="app-header" i18n>Admin - Policies</div>
+  <div class="main-cont">
+    <div class="side-nav">
+      <div class="list-cont">
+        <div
+          role="button"
+          class="list-wrap mt-10vw"
+          (click)="selNav('View Policy', 'view', true)"
+          [ngClass]="navActiveItem[0].isActive ? 'nav-active' : 'nav-inactive'"
+        >
+          <span
+            ><mat-icon aria-label="icon" class="va-sub p-t-2px"
+              >home</mat-icon
+            ></span
+          >
+          <span class="list-txt" i18n>View Policy</span>
+        </div>
+        <div
+          role="button"
+          class="list-wrap"
+          (click)="selNav('Add Policy', 'add', true)"
+          [ngClass]="navActiveItem[1].isActive ? 'nav-active' : 'nav-inactive'"
+        >
+          <span
+            ><mat-icon aria-label="icon" class="va-sub p-t-2px"
+              >add_circle</mat-icon
+            ></span
+          >
+          <span class="list-txt" i18n>Add Policy</span>
+        </div>
+        <div
+          role="button"
+          class="list-wrap"
+          (click)="selNav('Edit Policy', 'edit', true)"
+          [ngClass]="navActiveItem[2].isActive ? 'nav-active' : 'nav-inactive'"
+        >
+          <span
+            ><mat-icon aria-label="icon" class="va-sub p-t-2px"
+              >update</mat-icon
+            ></span
+          >
+          <span class="list-txt" i18n>Edit Policy</span>
+        </div>
+      </div>
+    </div>
+    <div class="w-85pct">
+      <div
+        class="alert alert-success m-5pct"
+        role="alert"
+        style="display: none"
+      >
+        <mat-icon aria-label="icon" class="mr-10px va-sub"
+          >check_circle</mat-icon
+        >
+        <span i18n>Policy successfully updated / added</span>
+      </div>
+      <div class="alert alert-danger m-5pct" role="alert">
+        <mat-icon aria-label="icon" class="mr-10px va-sub">warning</mat-icon>
+        <span i18n>Server down, policy not updated</span>
+      </div>
+      <div class="data-cont m-5pct"><router-outlet /></div>
+    </div>
+  </div>
+  <div class="app-footer" i18n>Footer</div>
+</div>

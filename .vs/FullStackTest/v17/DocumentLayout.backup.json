@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\data\\policyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\data\\policyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\data\\ipolicyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\data\\ipolicyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\data\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\data\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\data\\policyholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\data\\policyholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\data\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\data\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\candidatenotes.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\candidatenotes.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\fullstacktest.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\fullstacktest.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|d:\\web\\angular\\6865277-mp-main\\6865277-mp-main\\fullstacktest\\fullstacktest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D58A9050-292C-4DB2-B9F3-895798A7719E}|FullStackTest\\FullStackTest.csproj|solutionrelative:fullstacktest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\Policy.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Data\\Policy.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\Policy.cs",
+              "RelativeToolTip": "FullStackTest\\Data\\Policy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:49:26.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Program.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Program.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Program.cs",
+              "RelativeToolTip": "FullStackTest\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwEUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:23:18.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PolicyController.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Controllers\\PolicyController.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Controllers\\PolicyController.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Controllers\\PolicyController.cs",
+              "RelativeToolTip": "FullStackTest\\Controllers\\PolicyController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:30:50.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\Gender.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Data\\Gender.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\Gender.cs",
+              "RelativeToolTip": "FullStackTest\\Data\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:49:23.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PolicyRepository.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\PolicyRepository.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Data\\PolicyRepository.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\PolicyRepository.cs",
+              "RelativeToolTip": "FullStackTest\\Data\\PolicyRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:49:27.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPolicyRepository.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\IPolicyRepository.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Data\\IPolicyRepository.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\IPolicyRepository.cs",
+              "RelativeToolTip": "FullStackTest\\Data\\IPolicyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T11:48:38.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.txt",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\README.txt",
+              "RelativeDocumentMoniker": "FullStackTest\\README.txt",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\README.txt",
+              "RelativeToolTip": "FullStackTest\\README.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-02-09T13:42:56.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FullStackTest\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FullStackTest\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-09T11:27:24.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PolicyHolder.cs",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\PolicyHolder.cs",
+              "RelativeDocumentMoniker": "FullStackTest\\Data\\PolicyHolder.cs",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\Data\\PolicyHolder.cs",
+              "RelativeToolTip": "FullStackTest\\Data\\PolicyHolder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:09:07.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CandidateNotes.txt",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\CandidateNotes.txt",
+              "RelativeDocumentMoniker": "FullStackTest\\CandidateNotes.txt",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\CandidateNotes.txt",
+              "RelativeToolTip": "FullStackTest\\CandidateNotes.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-02-09T13:42:53.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FullStackTest",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\FullStackTest.csproj",
+              "RelativeDocumentMoniker": "FullStackTest\\FullStackTest.csproj",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\FullStackTest.csproj",
+              "RelativeToolTip": "FullStackTest\\FullStackTest.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-02-09T11:27:19.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\appsettings.json",
+              "RelativeDocumentMoniker": "FullStackTest\\appsettings.json",
+              "ToolTip": "D:\\Web\\Angular\\6865277-MP-main\\6865277-MP-main\\FullStackTest\\FullStackTest\\appsettings.json",
+              "RelativeToolTip": "FullStackTest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-09T11:27:14.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
